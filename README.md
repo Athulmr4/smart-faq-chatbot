@@ -1,11 +1,11 @@
-# 🤖 Smart FAQ Chatbot (College Website)
+#  Smart FAQ Chatbot (College Website)
 
 An AI-powered chatbot that answers user questions based on the content of a college website.
 This project uses **Retrieval-Augmented Generation (RAG)** with a **Large Language Model (LLM)** to provide accurate and context-aware responses.
 
 ---
 
-## 📌 Overview
+##  Overview
 
 College websites contain a large amount of information such as faculty details, courses, administration, etc.
 Finding specific information manually can be time-consuming.
@@ -18,19 +18,19 @@ This project solves that problem by building a **chatbot interface** where users
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 🌐 Website-based question answering
-* 💬 ChatGPT-style conversational interface
-* 🧠 Context-aware responses using RAG
-* ⚡ Fast inference using Groq API
-* 📄 Automatic content extraction from webpages
-* 🔍 Semantic search using vector embeddings
-* 🗑 Clear chat functionality
+*  Website-based question answering
+*  ChatGPT-style conversational interface
+*  Context-aware responses using RAG
+*  Fast inference using Groq API
+*  Automatic content extraction from webpages
+*  Semantic search using vector embeddings
+*  Clear chat functionality
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 User Question
 ↓
@@ -50,7 +50,7 @@ Generated Answer
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * **Python**
 * **Streamlit** – User Interface
@@ -62,7 +62,7 @@ Generated Answer
 
 ---
 
-## 🧠 Key Concepts
+##  Key Concepts
 
 * **LLM (Large Language Model):** Generates human-like responses
 * **RAG (Retrieval-Augmented Generation):** Combines retrieval + generation
@@ -72,7 +72,7 @@ Generated Answer
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1️⃣ Clone the repository
 
@@ -109,7 +109,7 @@ streamlit run app.py
 
 ---
 
-## 💡 How It Works
+##  How It Works
 
 1. User enters a **college website URL**
 2. The system extracts webpage content using BeautifulSoup
@@ -122,7 +122,7 @@ streamlit run app.py
 
 ---
 
-## 💬 Example Usage
+##  Example Usage
 
 **Input:**
 
@@ -138,7 +138,7 @@ The principal of the college is Dr. XYZ.
 
 ---
 
-## 📸 User Interface
+##  User Interface
 
 * Chat-based interface similar to ChatGPT
 * Displays conversation history
@@ -147,7 +147,7 @@ The principal of the college is Dr. XYZ.
 
 ---
 
-## ✅ Advantages
+##  Advantages
 
 * Fast and interactive
 * Reduces manual searching
@@ -157,7 +157,7 @@ The principal of the college is Dr. XYZ.
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 * Works best with **static web content**
 * May not capture **JavaScript-rendered content**
@@ -166,7 +166,7 @@ The principal of the college is Dr. XYZ.
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 * Multi-page website crawling
 * Support dynamic content using Selenium/Playwright
@@ -176,7 +176,7 @@ The principal of the college is Dr. XYZ.
 
 ---
 
-## 🧪 Project Structure
+##  Project Structure
 
 ```bash
 smart-faq-chatbot/
@@ -188,20 +188,20 @@ smart-faq-chatbot/
 
 ---
 
-## 🔐 Security Note
+##  Security Note
 
 * API keys are stored securely using `.env`
 * `.env` file is excluded via `.gitignore`
 
 ---
 
-## 🎓 Conclusion
+##  Conclusion
 
 This project demonstrates how **AI + RAG + Web Scraping** can be combined to build an intelligent chatbot that improves access to information on college websites.
 
 ---
 
-## 🙌 Acknowledgements
+##  Acknowledgements
 
 * Groq API
 * LangChain
@@ -210,7 +210,7 @@ This project demonstrates how **AI + RAG + Web Scraping** can be combined to bui
 
 ---
 
-## 📬 Contact
+##  Contact
 
 For any queries or suggestions, feel free to reach out.
 
